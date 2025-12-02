@@ -4,6 +4,7 @@ import { Badge } from './ui/badge';
 import { ChefHat, Clock, Users } from 'lucide-react';
 import { DashboardHeader } from './DashboardHeader';
 import { DashboardFooter } from './DashboardFooter';
+import ApiTest from './ApiTest';
 
 export function Dashboard({ user, recipes, onLogout, onSelectRecipe, onStartNewRecipe }) {
   return (
@@ -12,6 +13,7 @@ export function Dashboard({ user, recipes, onLogout, onSelectRecipe, onStartNewR
 
       {/* Stats */}
       <div className="container mx-auto max-w-6xl p-8">
+        <ApiTest />
         <div className="grid grid-cols-3 gap-6 mb-10">
           <Card>
             <CardContent className="pt-8 pb-8">
